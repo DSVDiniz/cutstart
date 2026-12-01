@@ -1,0 +1,1 @@
+go run main.go cutterui.go windows_stuff.go set.go fuzzy.go lock_other.go log.go theme.go
